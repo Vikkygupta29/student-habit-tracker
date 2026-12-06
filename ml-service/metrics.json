@@ -1,0 +1,61 @@
+{
+  "linearRegression": {
+    "name": "Linear Regression (Baseline)",
+    "r2": 0.9302,
+    "mae": 2.28,
+    "rmse": 3.07
+  },
+  "randomForest": {
+    "name": "Random Forest Regressor (Production)",
+    "r2": 0.9463,
+    "mae": 2.06,
+    "rmse": 2.69
+  },
+  "comparisonSummary": {
+    "r2ImprovementPct": 1.7,
+    "maeReductionPct": 9.6,
+    "rmseReductionPct": 12.3,
+    "winner": "Random Forest Regressor"
+  },
+  "featureImportance": [
+    {
+      "feature": "previousScore",
+      "label": "Prior Academic Score",
+      "weight": 63.6
+    },
+    {
+      "feature": "sleepHours",
+      "label": "Sleep Duration",
+      "weight": 17.6
+    },
+    {
+      "feature": "studyHours",
+      "label": "Study Hours",
+      "weight": 10.0
+    },
+    {
+      "feature": "attendancePct",
+      "label": "Attendance Rate",
+      "weight": 4.5
+    },
+    {
+      "feature": "screenTimeHours",
+      "label": "Screen Time / Distraction",
+      "weight": 4.2
+    }
+  ],
+  "datasetSummary": {
+    "totalRecords": 1500,
+    "trainSplit": 1200,
+    "testSplit": 300,
+    "features": [
+      "studyHours",
+      "sleepHours",
+      "attendancePct",
+      "previousScore",
+      "screenTimeHours"
+    ],
+    "target": "examScore"
+  },
+  "trainedAt": "2026-11-29T05:40:33.206121Z"
+}

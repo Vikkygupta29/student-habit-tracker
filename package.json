@@ -1,0 +1,21 @@
+{
+  "name": "pulse-track-ai",
+  "version": "1.0.0",
+  "description": "PulseTrack AI — Student Performance & Habit Tracker Monorepo",
+  "scripts": {
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build:client": "npm --prefix client run build"
+  },
+  "keywords": [
+    "mern",
+    "fastapi",
+    "machine-learning",
+    "scikit-learn",
+    "random-forest",
+    "student-tracker"
+  ],
+  "author": "PulseTrack AI Team",
+  "license": "MIT"
+}
